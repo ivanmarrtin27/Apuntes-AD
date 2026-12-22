@@ -1,8 +1,13 @@
-﻿# 1er Trimestre - Acceso a Datos
+# Acceso a Datos (AD) - 2º DAM
 
-Material de estudio y referencia para Acceso a Datos (2º DAM).
+Repositorio del curso completo de Acceso a Datos (2026-2027): apuntes, ejemplos del profesor, tareas, programación y correcciones de todos los trimestres.
 
 ## Contenido
+
+### Curso
+- [`curso/README.md`](curso/README.md) — índice de correcciones y material pendiente
+- `curso/programacion/` — programación del módulo y resumen
+- `curso/feedback/` — correcciones íntegras con las lecciones para próximas tareas
 
 ### Apuntes
 - `apuntes/` — PDFs de las unidades AD01 y AD02
