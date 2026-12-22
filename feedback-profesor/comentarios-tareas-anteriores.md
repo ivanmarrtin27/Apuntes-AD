@@ -8,6 +8,8 @@ Notas y observaciones recibidas sobre las tareas de Acceso a Datos del primer tr
 | --- | --- | --- |
 | Fichero de acceso aleatorio | **4,38** | CE 1.a: 5,00 / CE 1.f: 3,75 |
 | Online AD01 JSON (taller) | **6,25** | CE 1.c: 8,00 / CE 1.f: 4,50 |
+| [Tarea 02, taller mecánico MySQL](../curso/feedback/AD-Tarea02-MySQL.md) | **9,00** | CE 2.b: 8,25 / CE 2.e: 10,00 / CE 2.g: 8,65 |
+| [Presencial 1.er trimestre, GestorTienda](../curso/feedback/AD-Presencial-GestorTienda.md) | **8,15** | CE 1.d: 9,00 / CE 1.e: 7,75 / CE 1.g: 4,25 / CE 2.f: 9,75 / CE 2.h: 10,00 |
 
 ---
 
