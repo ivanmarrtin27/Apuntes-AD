@@ -24,17 +24,7 @@ Se omiten `.git/`, `.gradle/`, `build/`, `bin/` y `.vscode/`.
 
 | Tarea | Proyecto | Corrección |
 |---|---|---|
-| Tarea 02, taller mecánico MySQL | [mis-tareas/Tarea02](../mis-tareas/Tarea02) | [AD-Tarea02-MySQL.md](./feedback/AD-Tarea02-MySQL.md) |
-| Presencial del 1.er trimestre, GestorTienda (tal como se entregó) | [mis-tareas/TareaPresencial1-GestorTienda](../mis-tareas/TareaPresencial1-GestorTienda) | [AD-Presencial-GestorTienda.md](./feedback/AD-Presencial-GestorTienda.md) |
-
-El [README de Tarea02](../mis-tareas/Tarea02/README.md) contiene el enunciado de la fase JSON del taller, no el de la fase MySQL.
-
-## Código entregado
-
-Se omiten `.git/`, `.gradle/`, `build/`, `bin/` y `.vscode/`.
-
-| Tarea | Proyecto | Corrección |
-|---|---|---|
+| Fichero de acceso aleatorio (tal como se entregó) | [mis-tareas/Tarea01-FicheroAleatorio](../mis-tareas/Tarea01-FicheroAleatorio) | [comentarios-tareas-anteriores.md](../feedback-profesor/comentarios-tareas-anteriores.md) |
 | Tarea 02, taller mecánico MySQL | [mis-tareas/Tarea02](../mis-tareas/Tarea02) | [AD-Tarea02-MySQL.md](./feedback/AD-Tarea02-MySQL.md) |
 | Presencial del 1.er trimestre, GestorTienda (tal como se entregó) | [mis-tareas/TareaPresencial1-GestorTienda](../mis-tareas/TareaPresencial1-GestorTienda) | [AD-Presencial-GestorTienda.md](./feedback/AD-Presencial-GestorTienda.md) |
 

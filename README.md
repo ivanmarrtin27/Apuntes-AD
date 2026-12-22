@@ -17,9 +17,9 @@ Repositorio del curso completo de Acceso a Datos (2026-2027): apuntes, ejemplos 
 - `profesor/U2_ManejoDeConectores` — [2627_AD_U2_ManejoDeConectores](https://github.com/andresrubiodelrio/2627_AD_U2_ManejoDeConectores)
 
 ### Mis tareas
+- `mis-tareas/Tarea01-FicheroAleatorio` — T1: fichero de acceso aleatorio de departamentos (tal como se entregó)
 - `mis-tareas/Tarea01` — persistencia con ficheros (JSON/XML)
 - `mis-tareas/Tarea02` — persistencia MySQL / JDBC
-- `mis-tareas/TareaPresencial1-GestorTienda` — presencial del 1.er trimestre: JSON, XML, JDBC y transacciones (tal como se entregó)
 - `mis-tareas/TareaPresencial1-GestorTienda` — presencial del 1.er trimestre: JSON, XML, JDBC y transacciones (tal como se entregó)
 
 ### Feedback del profesor
