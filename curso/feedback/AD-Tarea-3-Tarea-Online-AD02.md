@@ -1,9 +1,9 @@
-# Corrección: AD Tarea 02, taller mecánico con MySQL
+# Corrección: AD Tarea 3: Tarea Online AD02 (taller mecánico con MySQL)
 
 | Campo | Valor |
 |---|---|
 | Módulo | Acceso a Datos (AD) |
-| Tarea | Tarea 02: taller mecánico, persistencia en MySQL (online) |
+| Tarea | Tarea 3: Tarea Online AD02, taller mecánico con persistencia en MySQL |
 | Profesor | Andrés Rubio del Río |
 | Fecha de recepción | 2026-12-22 |
 | Nota final | **9,00 / 10** |

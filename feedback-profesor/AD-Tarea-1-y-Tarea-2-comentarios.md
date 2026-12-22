@@ -6,14 +6,14 @@ Notas y observaciones recibidas sobre las tareas de Acceso a Datos del primer tr
 
 | Tarea | Nota | Desglose CE |
 | --- | --- | --- |
-| Fichero de acceso aleatorio | **4,38** | CE 1.a: 5,00 / CE 1.f: 3,75 |
-| Online AD01 JSON (taller) | **6,25** | CE 1.c: 8,00 / CE 1.f: 4,50 |
-| [Tarea 02, taller mecánico MySQL](../curso/feedback/AD-Tarea02-MySQL.md) | **9,00** | CE 2.b: 8,25 / CE 2.e: 10,00 / CE 2.g: 8,65 |
-| [Presencial 1.er trimestre, GestorTienda](../curso/feedback/AD-Presencial-GestorTienda.md) | **8,15** | CE 1.d: 9,00 / CE 1.e: 7,75 / CE 1.g: 4,25 / CE 2.f: 9,75 / CE 2.h: 10,00 |
+| Tarea 1: Ficheros de acceso aleatorio | **4,38** | CE 1.a: 5,00 / CE 1.f: 3,75 |
+| Tarea 2: Tarea Online AD01 | **6,25** | CE 1.c: 8,00 / CE 1.f: 4,50 |
+| [Tarea 3: Tarea Online AD02](../curso/feedback/AD-Tarea-3-Tarea-Online-AD02.md) | **9,00** | CE 2.b: 8,25 / CE 2.e: 10,00 / CE 2.g: 8,65 |
+| [Tarea 4: Tarea presencial con ordenador](../curso/feedback/AD-Tarea-4-Tarea-presencial-con-ordenador.md) | **8,15** | CE 1.d: 9,00 / CE 1.e: 7,75 / CE 1.g: 4,25 / CE 2.f: 9,75 / CE 2.h: 10,00 |
 
 ---
 
-## Feedback 1 — Ficheros de acceso aleatorio
+## Feedback 1 — Tarea 1: Ficheros de acceso aleatorio
 
 ### Aspectos correctos
 
@@ -32,7 +32,7 @@ Notas y observaciones recibidas sobre las tareas de Acceso a Datos del primer tr
 
 ---
 
-## Feedback 2 — JSON del taller mecánico
+## Feedback 2 — Tarea 2: Tarea Online AD01 (JSON del taller mecánico)
 
 ### Aspectos correctos
 

@@ -1,9 +1,9 @@
-# Corrección: AD tarea presencial del 1.er trimestre, GestorTienda
+# Corrección: AD Tarea 4: Tarea presencial con ordenador (GestorTienda)
 
 | Campo | Valor |
 |---|---|
 | Módulo | Acceso a Datos (AD) |
-| Tarea | Tarea presencial / examen del 1.er trimestre: GestorTienda (JSON, XML, JDBC, transacciones) |
+| Tarea | Tarea 4: Tarea presencial con ordenador, GestorTienda (JSON, XML, JDBC, transacciones) |
 | Profesor | Andrés Rubio del Río |
 | Fecha de recepción | 2026-12-22 |
 | Nota final | **8,15 / 10** |
