@@ -18,6 +18,28 @@ Cada corrección nueva se guarda en `curso/feedback/` y se confirma con un commi
 | Tarea 02, taller mecánico MySQL | 2.b, 2.e, 2.g | 9,00 | [AD-Tarea02-MySQL.md](./feedback/AD-Tarea02-MySQL.md) |
 | Presencial del 1.er trimestre, GestorTienda | 1.d, 1.e, 1.g, 2.f, 2.h | 8,15 | [AD-Presencial-GestorTienda.md](./feedback/AD-Presencial-GestorTienda.md) |
 
+## Código entregado
+
+Se omiten `.git/`, `.gradle/`, `build/`, `bin/` y `.vscode/`.
+
+| Tarea | Proyecto | Corrección |
+|---|---|---|
+| Tarea 02, taller mecánico MySQL | [mis-tareas/Tarea02](../mis-tareas/Tarea02) | [AD-Tarea02-MySQL.md](./feedback/AD-Tarea02-MySQL.md) |
+| Presencial del 1.er trimestre, GestorTienda (tal como se entregó) | [mis-tareas/TareaPresencial1-GestorTienda](../mis-tareas/TareaPresencial1-GestorTienda) | [AD-Presencial-GestorTienda.md](./feedback/AD-Presencial-GestorTienda.md) |
+
+El [README de Tarea02](../mis-tareas/Tarea02/README.md) contiene el enunciado de la fase JSON del taller, no el de la fase MySQL.
+
+## Código entregado
+
+Se omiten `.git/`, `.gradle/`, `build/`, `bin/` y `.vscode/`.
+
+| Tarea | Proyecto | Corrección |
+|---|---|---|
+| Tarea 02, taller mecánico MySQL | [mis-tareas/Tarea02](../mis-tareas/Tarea02) | [AD-Tarea02-MySQL.md](./feedback/AD-Tarea02-MySQL.md) |
+| Presencial del 1.er trimestre, GestorTienda (tal como se entregó) | [mis-tareas/TareaPresencial1-GestorTienda](../mis-tareas/TareaPresencial1-GestorTienda) | [AD-Presencial-GestorTienda.md](./feedback/AD-Presencial-GestorTienda.md) |
+
+El [README de Tarea02](../mis-tareas/Tarea02/README.md) contiene el enunciado de la fase JSON del taller, no el de la fase MySQL.
+
 ## Pendiente de recibir
 
 - [ ] Enunciados de las tareas

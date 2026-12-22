@@ -1,0 +1,75 @@
+{
+  "cliente" : [ {
+    "CODCLIENTE" : 1,
+    "NOMBRE" : "Lucía Torres",
+    "POBLACION" : "Almería",
+    "TLF" : "950145625",
+    "numcompras" : 3
+  }, {
+    "CODCLIENTE" : 2,
+    "NOMBRE" : "Javier Molina",
+    "POBLACION" : "Roquetas de Mar",
+    "TLF" : "950121212",
+    "numcompras" : 3
+  }, {
+    "CODCLIENTE" : 3,
+    "NOMBRE" : "Marta Ruiz",
+    "POBLACION" : "El Ejido",
+    "TLF" : "950232456",
+    "numcompras" : 0
+  }, {
+    "CODCLIENTE" : 4,
+    "NOMBRE" : "Pablo Navarro",
+    "POBLACION" : "Almería",
+    "TLF" : "950475869",
+    "numcompras" : 2
+  }, {
+    "CODCLIENTE" : 5,
+    "NOMBRE" : "Nuria López",
+    "POBLACION" : "Níjar",
+    "TLF" : "950142536",
+    "numcompras" : 2
+  }, {
+    "CODCLIENTE" : 6,
+    "NOMBRE" : "Adrián García",
+    "POBLACION" : "Vícar",
+    "TLF" : "950172839",
+    "numcompras" : 0
+  }, {
+    "CODCLIENTE" : 7,
+    "NOMBRE" : "Clara Jiménez",
+    "POBLACION" : "Aguadulce",
+    "TLF" : "950748596",
+    "numcompras" : 0
+  }, {
+    "CODCLIENTE" : 8,
+    "NOMBRE" : "Diego Martín",
+    "POBLACION" : "Huércal de Almería",
+    "TLF" : "950718293",
+    "numcompras" : 0
+  }, {
+    "CODCLIENTE" : 9,
+    "NOMBRE" : "Elena Campos",
+    "POBLACION" : "Almería",
+    "TLF" : "950415263",
+    "numcompras" : 0
+  }, {
+    "CODCLIENTE" : 10,
+    "NOMBRE" : "Álvaro Sánchez",
+    "POBLACION" : "Níjar",
+    "TLF" : "950147258",
+    "numcompras" : 0
+  }, {
+    "CODCLIENTE" : 11,
+    "NOMBRE" : "Sara Romero",
+    "POBLACION" : "El Ejido",
+    "TLF" : "950258369",
+    "numcompras" : 0
+  }, {
+    "CODCLIENTE" : 12,
+    "NOMBRE" : "Hugo Fernández",
+    "POBLACION" : "Roquetas de Mar",
+    "TLF" : "950147369",
+    "numcompras" : 0
+  } ]
+}

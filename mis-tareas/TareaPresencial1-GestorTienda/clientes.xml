@@ -1,0 +1,86 @@
+<clientes>
+  <cliente>
+    <CODCLIENTE>1</CODCLIENTE>
+    <NOMBRE>Lucía Torres</NOMBRE>
+    <POBLACION>Almería</POBLACION>
+    <TLF>950145625</TLF>
+    <numcompras>3</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>2</CODCLIENTE>
+    <NOMBRE>Javier Molina</NOMBRE>
+    <POBLACION>Roquetas de Mar</POBLACION>
+    <TLF>950121212</TLF>
+    <numcompras>3</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>3</CODCLIENTE>
+    <NOMBRE>Marta Ruiz</NOMBRE>
+    <POBLACION>El Ejido</POBLACION>
+    <TLF>950232456</TLF>
+    <numcompras>0</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>4</CODCLIENTE>
+    <NOMBRE>Pablo Navarro</NOMBRE>
+    <POBLACION>Almería</POBLACION>
+    <TLF>950475869</TLF>
+    <numcompras>2</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>5</CODCLIENTE>
+    <NOMBRE>Nuria López</NOMBRE>
+    <POBLACION>Níjar</POBLACION>
+    <TLF>950142536</TLF>
+    <numcompras>2</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>6</CODCLIENTE>
+    <NOMBRE>Adrián García</NOMBRE>
+    <POBLACION>Vícar</POBLACION>
+    <TLF>950172839</TLF>
+    <numcompras>0</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>7</CODCLIENTE>
+    <NOMBRE>Clara Jiménez</NOMBRE>
+    <POBLACION>Aguadulce</POBLACION>
+    <TLF>950748596</TLF>
+    <numcompras>0</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>8</CODCLIENTE>
+    <NOMBRE>Diego Martín</NOMBRE>
+    <POBLACION>Huércal de Almería</POBLACION>
+    <TLF>950718293</TLF>
+    <numcompras>0</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>9</CODCLIENTE>
+    <NOMBRE>Elena Campos</NOMBRE>
+    <POBLACION>Almería</POBLACION>
+    <TLF>950415263</TLF>
+    <numcompras>0</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>10</CODCLIENTE>
+    <NOMBRE>Álvaro Sánchez</NOMBRE>
+    <POBLACION>Níjar</POBLACION>
+    <TLF>950147258</TLF>
+    <numcompras>0</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>11</CODCLIENTE>
+    <NOMBRE>Sara Romero</NOMBRE>
+    <POBLACION>El Ejido</POBLACION>
+    <TLF>950258369</TLF>
+    <numcompras>0</numcompras>
+  </cliente>
+  <cliente>
+    <CODCLIENTE>12</CODCLIENTE>
+    <NOMBRE>Hugo Fernández</NOMBRE>
+    <POBLACION>Roquetas de Mar</POBLACION>
+    <TLF>950147369</TLF>
+    <numcompras>0</numcompras>
+  </cliente>
+</clientes>

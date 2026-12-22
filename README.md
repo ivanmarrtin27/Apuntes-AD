@@ -19,6 +19,8 @@ Repositorio del curso completo de Acceso a Datos (2026-2027): apuntes, ejemplos 
 ### Mis tareas
 - `mis-tareas/Tarea01` — persistencia con ficheros (JSON/XML)
 - `mis-tareas/Tarea02` — persistencia MySQL / JDBC
+- `mis-tareas/TareaPresencial1-GestorTienda` — presencial del 1.er trimestre: JSON, XML, JDBC y transacciones (tal como se entregó)
+- `mis-tareas/TareaPresencial1-GestorTienda` — presencial del 1.er trimestre: JSON, XML, JDBC y transacciones (tal como se entregó)
 
 ### Feedback del profesor
 - `feedback-profesor/comentarios-tareas-anteriores.md` — notas y observaciones de tareas AD anteriores
